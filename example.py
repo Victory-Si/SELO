@@ -5,8 +5,8 @@ import sys
 
 import numpy as np
 
-from selo_wiloc import Localizer, SourceScene
-from selo_wiloc.train import train_encoder
+from selo import Localizer, SourceScene
+from selo.train import train_encoder
 
 
 def main():

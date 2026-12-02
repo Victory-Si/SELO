@@ -6,10 +6,10 @@ import unittest
 
 import numpy as np
 
-from selo_wiloc import Encoder, Localizer, SourceScene
-from selo_wiloc.encoder import LAYER_SHAPES
-from selo_wiloc.localizer import Region
-from selo_wiloc.routing import partition
+from selo import Encoder, Localizer, SourceScene
+from selo.encoder import LAYER_SHAPES
+from selo.localizer import Region
+from selo.routing import partition
 
 
 class LocalizerTests(unittest.TestCase):

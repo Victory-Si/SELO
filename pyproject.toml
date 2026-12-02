@@ -3,13 +3,16 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "selo-wiloc"
+name = "SELO"
 version = "0.3.0"
 description = "SELO algorithm with array-based source training and localization"
 readme = "README.md"
 requires-python = ">=3.11"
 license = {file = "LICENSE"}
 dependencies = ["numpy>=1.26,<3", "scipy>=1.13,<2"]
+
+[project.urls]
+Repository = "https://github.com/Victory-Si/SELO"
 
 [project.optional-dependencies]
 train = ["torch>=2.6,<3"]

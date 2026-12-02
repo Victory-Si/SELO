@@ -6,11 +6,11 @@ from unittest.mock import patch
 
 import numpy as np
 
-from selo_wiloc import Encoder, Localizer, SourceScene
+from selo import Encoder, Localizer, SourceScene
 
 if find_spec("torch") is not None:
     import torch
-    from selo_wiloc.train import SourceEncoder, episode, episode_prediction, point_loss, train_encoder
+    from selo.train import SourceEncoder, episode, episode_prediction, point_loss, train_encoder
 
 
 @unittest.skipUnless(find_spec("torch") is not None, "Install the [train] extra")

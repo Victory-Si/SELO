@@ -37,8 +37,8 @@ Target query coordinates are not an inference input.
 ## Train and localize
 
 ```python
-from selo_wiloc import SourceScene, Localizer
-from selo_wiloc.train import train_encoder
+from selo import SourceScene, Localizer
+from selo.train import train_encoder
 
 # Supply your own arrays; add one SourceScene per source floor/scene.
 sources = [SourceScene(source_x, source_mask, source_xy, source_ap_ids)]

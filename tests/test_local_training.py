@@ -3,7 +3,7 @@
 import unittest
 import numpy as np
 
-from selo_wiloc.localizer import Region
+from selo.localizer import Region
 
 from importlib.util import find_spec
 
@@ -11,9 +11,9 @@ if find_spec("torch") is not None:
     import torch
 
 if find_spec("torch") is not None:
-    from selo_wiloc.local_training import local_prediction
-    from selo_wiloc.local_training import neighbourhoods
-    from selo_wiloc.train import (
+    from selo.local_training import local_prediction
+    from selo.local_training import neighbourhoods
+    from selo.train import (
         BANDWIDTH_FLOOR, COORDINATE_UNIT, RIDGE, squared_distance,
     )
 
