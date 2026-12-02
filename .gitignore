@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+*.npz
+*.npy
+*.pt
+*.pth
+*.mat
+data/
+checkpoints/
+results/
+logs/
